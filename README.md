@@ -15,7 +15,7 @@ At Ivisys, I build and run production pipelines that turn raw JSON files into De
 | ML tools | scikit-learn, TensorFlow, PyTorch, Keras, XGBoost, LightGBM, MLflow |
 | Statistics | A/B testing, hypothesis testing, Bayesian inference, Statsmodels |
 | Visualization | Power BI, Tableau, Spotfire, Streamlit, Matplotlib, Seaborn, Plotly, ggplot2 |
-| Tools and practices | FastAPI, REST APIs, Git, Docker, CI/CD, MLOps, Agile, Jupyter, VS Code, AI-assisted development (Claude) |
+| Tools and practices | FastAPI, REST APIs, Git, Docker, CI/CD, MLOps, Agile, Jupyter, VS Code |
 
 ## Selected projects
 
